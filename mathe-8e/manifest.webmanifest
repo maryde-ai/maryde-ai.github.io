@@ -1,0 +1,9 @@
+{
+  "background_color" : "#ffffff",
+  "display" : "fullscreen",
+  "name" : "Mathe 8e",
+  "orientation" : "landscape",
+  "scope" : ".\/",
+  "short_name" : "Mathe 8e",
+  "start_url" : ".\/"
+}
