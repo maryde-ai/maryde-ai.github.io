@@ -1,0 +1,9 @@
+{
+  "background_color" : "#ffffff",
+  "display" : "fullscreen",
+  "name" : "Mathe 6a",
+  "orientation" : "landscape",
+  "scope" : ".\/",
+  "short_name" : "Mathe 6a",
+  "start_url" : ".\/"
+}
