@@ -1,0 +1,9 @@
+{
+  "background_color" : "#ffffff",
+  "display" : "fullscreen",
+  "name" : "Dänisch 11",
+  "orientation" : "landscape",
+  "scope" : ".\/",
+  "short_name" : "Dänisch 11",
+  "start_url" : ".\/"
+}
