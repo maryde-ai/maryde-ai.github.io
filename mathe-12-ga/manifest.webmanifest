@@ -1,0 +1,9 @@
+{
+  "background_color" : "#ffffff",
+  "display" : "fullscreen",
+  "name" : "Mathe 12 gA",
+  "orientation" : "landscape",
+  "scope" : ".\/",
+  "short_name" : "Mathe 12 gA",
+  "start_url" : ".\/"
+}
