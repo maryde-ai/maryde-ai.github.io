@@ -1,0 +1,9 @@
+{
+  "background_color" : "#ffffff",
+  "display" : "fullscreen",
+  "name" : "Lasses Klasse",
+  "orientation" : "landscape",
+  "scope" : ".\/",
+  "short_name" : "Lasses Klasse",
+  "start_url" : ".\/"
+}
