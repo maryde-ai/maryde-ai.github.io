@@ -44,8 +44,7 @@ a{color:inherit;text-decoration:none}
 #turn button{margin-top:10px;font:600 16px 'Source Sans 3',sans-serif;color:#fff;background:transparent;border:2px solid rgba(255,255,255,.6);border-radius:22px;padding:10px 20px}
 @keyframes rot{0%,30%{transform:rotate(0)}60%,100%{transform:rotate(-90deg)}}
 #turn svg{animation:rot 2.4s ease-in-out infinite alternate}
-.hilfe{position:absolute;right:32px;top:26px;z-index:2;display:flex;align-items:center;gap:10px;height:52px;padding:0 20px 0 8px;border-radius:26px;background:rgba(255,255,255,.7);border:2px solid var(--symR);color:var(--akzentD);font:400 30px 'Pompiere',cursive;cursor:pointer;box-sizing:border-box}
-.hilfe b{width:36px;height:36px;border-radius:50%;background:var(--akzent);color:#fff;display:flex;align-items:center;justify-content:center;font:700 22px 'Source Sans 3',sans-serif}
+.hilfe{position:absolute;right:26px;top:26px;z-index:2;width:50px;height:50px;padding:0 0 3px;border-radius:50%;border:2px solid var(--symR);background:var(--symG);color:var(--symR);display:flex;align-items:center;justify-content:center;box-sizing:border-box;font:400 38px/1 'Pompiere',cursive;cursor:pointer;opacity:.8}
 #tourRing{position:fixed;z-index:6;pointer-events:none;border:3px solid var(--akzent);border-radius:16px;box-shadow:0 0 0 4px rgba(255,255,255,.75);animation:tpuls 1.4s ease-in-out infinite}
 @keyframes tpuls{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.05);opacity:.55}}
 #tour{position:fixed;z-index:7;width:min(300px,80vw);background:var(--akzentD);color:#fff;border-radius:16px;padding:12px 38px 12px 16px;box-sizing:border-box;font:500 16px/1.35 'Source Sans 3',sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.28);transition:left .2s,top .2s}
@@ -57,8 +56,7 @@ a{color:inherit;text-decoration:none}
 </head>
 <body>
 <div id="stage">
-<section id="p_start" class="pg" hidden><div class="seite" data-titel="Dänisch 9"><main class="m" style="gap:16px;position:relative">
-<button class="hilfe" type="button" aria-label="Anleitung"><b>?</b>Anleitung</button>
+<section id="p_start" class="pg" hidden><div class="seite" data-titel="Dänisch 9"><main class="m" style="gap:16px">
 <div style="align-self:flex-start;position:relative;padding-bottom:6px;height:138.6px">
 <h1 class="madi" style="font-size:132px;line-height:1.05;padding-left:6px">God morgen!</h1>
 <p class="pomp" style="margin:0;position:absolute;left:47%;top:104px;transform:translateX(-50%);white-space:nowrap;font-size:32px;color:var(--ue)">Dänisch 9</p>
@@ -69,7 +67,8 @@ a{color:inherit;text-decoration:none}
 <a href="#start" style="display:flex;align-items:center;gap:20px;flex:1;min-height:0;max-height:118px"><span class="kreis" style="width:66px;height:66px"><svg width="42" height="42" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20L20 8l14 12"/><path d="M10 18v15h20V18"/><path d="M17 33v-8h6v8"/></svg></span><span class="pomp eine" style="font-size:40px">Startside</span></a><a href="#th_f89770a8" style="display:flex;align-items:center;gap:20px;flex:1;min-height:0;max-height:118px;"><span class="kreis" style="width:66px;height:66px"><span class="pomp" style="font-size:34px">1</span></span><span class="pomp eine" style="font-size:40px;">Du og jeg</span></a><a href="#th_f9f8cfcf" style="display:flex;align-items:center;gap:20px;flex:1;min-height:0;max-height:118px;"><span class="kreis" style="width:66px;height:66px"><span class="pomp" style="font-size:34px">2</span></span><span class="pomp eine" style="font-size:40px;">I skolen</span></a><a href="#th_3d8f5add" data-tour style="display:flex;align-items:center;gap:20px;flex:1;min-height:0;max-height:118px;background:var(--hv);border-radius:14px;margin:0 -12px;padding:0 12px"><span class="kreis an" style="width:66px;height:66px"><span class="pomp" style="font-size:34px">3</span></span><span class="pomp eine fett" style="font-size:42px;color:var(--akzent)">Det er en aftale</span></a><a href="#th_7930b0dc" style="display:flex;align-items:center;gap:20px;flex:1;min-height:0;max-height:118px;"><span class="kreis" style="width:66px;height:66px"><span class="pomp" style="font-size:34px">4</span></span><span class="pomp eine" style="font-size:40px;">Familiens hverdag</span></a><a href="#th_5d610dcc" style="display:flex;align-items:center;gap:20px;flex:1;min-height:0;max-height:118px;"><span class="kreis" style="width:66px;height:66px"><span class="pomp" style="font-size:34px">5</span></span><span class="pomp eine" style="font-size:40px;">Hjem og hygge</span></a><a href="#th_6f778824" style="display:flex;align-items:center;gap:20px;flex:1;min-height:0;max-height:118px;"><span class="kreis" style="width:66px;height:66px"><span class="pomp" style="font-size:34px">6</span></span><span class="pomp eine" style="font-size:40px;">Sol og sommer</span></a>
 </nav>
 <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:22px">
-<section class="karte" style="flex:1;padding:18px 36px 24px;display:flex;flex-direction:column;gap:26px;min-height:0;overflow:hidden">
+<section class="karte" style="flex:1;padding:18px 36px 24px;display:flex;flex-direction:column;gap:26px;min-height:0;overflow:hidden;position:relative">
+<button class="hilfe" type="button" aria-label="Anleitung" title="Anleitung">?</button>
 <h2 class="madi" style="font-size:70px;line-height:1">Vigtigt i dag:</h2>
 <div style="display:flex;align-items:center;gap:22px"><a href="#st_claude-8374e2ecb18f348c" aria-label="Aktuelles Tafelbild"><span style="width:64px;height:64px;border-radius:16px;display:flex;align-items:center;justify-content:center;flex:none;background:var(--symG);border:2px solid var(--symR);box-sizing:border-box;color:var(--symR)"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="30" height="20" rx="2"/><path d="M13 33l7-6 7 6M10 14h12M10 19h8"/></svg></span></a><span style="display:flex;flex-direction:column;gap:2px;min-width:0"><span class="pomp eine" style="font-size:40px;line-height:1.1">Aktuelles Tafelbild</span><span class="pomp eine" style="font-size:28px;line-height:1.15;color:var(--neben)">Do, 17.12. · Jul i Danmark</span></span></div>
 </section>
@@ -378,7 +377,7 @@ function tourSchritt(){const p=document.querySelector('.pg:not([hidden])');if(!p
  if(tl===5){if(start)return{z:q('[data-tour]')||q('main a[href^="#th_"]'),t:'Unter <b>Inhalt</b> findest du alle <b>Themen</b>. Tippe auf ein Thema, dann siehst du die Unterthemen mit ihren Tafelbildern.',ok:'Weiter',w:6};
   if(k.startsWith('th_')){const z=q('[data-tour]')||[...p.querySelectorAll('main a[href^="#st_"]')].pop();if(z)return{z,t:'Tippe auf ein <b>Unterthema</b>, dann siehst du sein Tafelbild.',ok:'Weiter',w:6}}
   tl=6}
- if(tl===6)return start?{z:q('.hilfe'),t:'Hier startest du die Anleitung jederzeit neu. <b>Tipp:</b> Tippe auf eine freie Stelle, dann wird die Seite zum Vollbild.',ok:'Fertig',w:-1}:{z:haus,t:'Fast geschafft! Tippe auf das <b>Haus</b>: zurück zur Startseite.'};
+ if(tl===6)return start?{z:q('.hilfe'),t:'Mit dem <b>?</b> startest du die Anleitung jederzeit neu. <b>Tipp:</b> Tippe auf eine freie Stelle, dann wird die Seite zum Vollbild.',ok:'Fertig',w:-1}:{z:haus,t:'Fast geschafft! Tippe auf das <b>Haus</b>: zurück zur Startseite.'};
  return null}
 function tourZeige(){if(tl<0)return;const p=document.querySelector('.pg:not([hidden])'),k=p?p.id.slice(2):'';
  if(tl===1&&tVorher.startsWith('st_')&&k.startsWith('st_')&&k!==tVorher)tl=2;/* gewischt → weiter */
