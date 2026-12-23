@@ -60,7 +60,7 @@ a{color:inherit;text-decoration:none}
 <div id="stage">
 <section id="p_start" class="pg" hidden><div class="seite" data-titel="Dänisch 11"><main class="m" style="gap:16px">
 <div style="align-self:flex-start;position:relative;padding-bottom:6px;height:138.6px">
-<h1 class="madi" style="font-family:'Ms Madi',cursive;font-size:132px;line-height:1.05;padding-left:6px">God morgen!</h1>
+<h1 class="madi" id="gruss" data-tag="God morgen!" data-abend="God morgen!" style="font-family:'Ms Madi',cursive;font-size:132px;line-height:1.05;padding-left:6px">God morgen!</h1>
 <p class="pomp" style="margin:0;position:absolute;left:47%;top:104px;transform:translateX(-50%);white-space:nowrap;font-size:32px;color:var(--ue)">Dänisch 11</p>
 </div>
 <div style="flex:1;min-height:0;display:flex;gap:22px">
@@ -375,6 +375,10 @@ document.addEventListener('click',e=>{if(e.target.closest('a,button,#tour')||als
  if(vollGeht){if(voll())(D_.exitFullscreen||D_.webkitExitFullscreen).call(D_);else(el_.requestFullscreen||el_.webkitRequestFullscreen).call(el_)}
  else{const ios=/iPhone|iPod/.test(navigator.userAgent);tipp(ios?'Vollbild: Unten bzw. oben auf das Teilen-Symbol tippen → „Zum Home-Bildschirm“. Dann öffnet sich die Seite ohne Leisten, wie eine App.':'Vollbild: Im Browser-Menü „Zum Startbildschirm hinzufügen“ wählen.')}});
 ['fullscreenchange','webkitfullscreenchange'].forEach(n=>D_.addEventListener(n,()=>setTimeout(fit,50)));
+/* Begrüßung nach Uhrzeit des Geräts: 5–11 Morgen, 11–18 Tag, sonst Abend (Grenzen wie HeftTexte.begruessung) */
+const gr=document.getElementById('gruss'),grM=gr.textContent;
+function gruss(){const s=new Date().getHours(),t=s>=5&&s<11?grM:s>=11&&s<18?gr.dataset.tag:gr.dataset.abend;if(gr.textContent!==t)gr.textContent=t}
+gruss();setInterval(gruss,60000);document.addEventListener('visibilitychange',gruss);
 fit();show();
 {let gesehen=true;try{gesehen=!!localStorage.getItem(ANL)}catch(e){}if(!gesehen)setTimeout(tourStart,600)}
 </script>
